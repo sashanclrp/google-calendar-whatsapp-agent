@@ -1,0 +1,13 @@
+[project]
+name = "wappa-makers"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agency-swarm>=1.3.1",
+    "google-api-python-client>=2.186.0",
+    "google-auth>=2.42.1",
+    "google-auth-oauthlib>=1.2.2",
+    "wappa>=0.1.10",
+]
